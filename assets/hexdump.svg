@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248" role="img" aria-label="triplexlove hexdump card">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C1120"/>
+      <stop offset="1" stop-color="#090D18"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141A2B"/>
+      <stop offset="1" stop-color="#101524"/>
+    </linearGradient>
+    <radialGradient id="violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C6CF0" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7C6CF0" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip2"><rect width="420" height="248" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip2)">
+    <rect width="420" height="248" fill="url(#bg2)"/>
+    <circle cx="390" cy="16" r="160" fill="url(#violet)"/>
+    <rect width="420" height="36" fill="url(#bar2)"/>
+    <line x1="0" y1="36" x2="420" y2="36" stroke="#222B39"/>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="247" rx="13.5" fill="none" stroke="#2E3A4C"/>
+  <rect x="18" y="13" width="10" height="10" rx="2.5" fill="none" stroke="#E3B341" stroke-width="1.4"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace">
+    <text x="36" y="22" font-size="11" fill="#C9D1D9">evidence.bin</text>
+    <text x="402" y="22" text-anchor="end" font-size="10.5" fill="#6E7681">48 bytes</text>
+    <g font-size="10.60">
+      <text x="18" y="68" fill="#6E7681">00000000</text>
+      <text x="76" y="68" fill="#89B4FA">53 54 41 59 20 43 55 52 49 4f 55 53</text>
+      <text x="312" y="68" fill="#A6E3A1">|STAY CURIOUS|</text>
+      <text x="18" y="96" fill="#6E7681">0000000c</text>
+      <text x="76" y="96" fill="#89B4FA">2e 20 56 45 52 49 46 59 20 45 56 45</text>
+      <text x="312" y="96" fill="#A6E3A1">|. VERIFY EVE|</text>
+      <text x="18" y="124" fill="#6E7681">00000018</text>
+      <text x="76" y="124" fill="#89B4FA">52 59 54 48 49 4e 47 2e 20 52 45 53</text>
+      <text x="312" y="124" fill="#A6E3A1">|RYTHING. RES|</text>
+      <text x="18" y="152" fill="#6E7681">00000024</text>
+      <text x="76" y="152" fill="#89B4FA">50 45 43 54 20 4c 49 4d 49 54 53 2e</text>
+      <text x="312" y="152" fill="#A6E3A1">|PECT LIMITS.|</text>
+    </g>
+    <line x1="18" y1="172" x2="402" y2="172" stroke="#222B39"/>
+    <text x="18" y="196" font-size="10.5" fill="#E3B341">sha256<tspan x="66" fill="#A5D6FF">6e8cb2c5…dac7428</tspan></text>
+    <text x="18" y="224" font-size="10" fill="#6E7681">0x00000030  &lt;EOF&gt;</text>
+    <text x="402" y="224" text-anchor="end" font-size="10" fill="#7D8590">// no shortcuts</text>
+  </g>
+</svg>

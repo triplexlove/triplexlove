@@ -1,6 +1,6 @@
 <div align="right">
-  <img align="right" src="https://github-readme-stats.vercel.app/api?username=triplexlove&show_icons=true&theme=tokyonight&hide_border=true" width="420px" alt="GitHub stats" />
-  <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=triplexlove&layout=compact&theme=tokyonight&hide_border=true" width="420px" alt="Top languages" />
+  <img align="right" src="assets/terminal.svg" width="420px" alt="triplexlove terminal card" />
+  <img align="right" src="assets/hexdump.svg" width="420px" alt="evidence.bin hexdump" />
 </div>
 
 <div align="left">

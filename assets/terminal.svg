@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248" role="img" aria-label="triplexlove terminal card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0A1322"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151B24"/>
+      <stop offset="1" stop-color="#10161F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2EA043" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#2EA043" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect width="420" height="248" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="420" height="248" fill="url(#bg)"/>
+    <circle cx="380" cy="10" r="170" fill="url(#glow)"/>
+    <rect width="420" height="36" fill="url(#bar)"/>
+    <line x1="0" y1="36" x2="420" y2="36" stroke="#222B39"/>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="247" rx="13.5" fill="none" stroke="#2E3A4C"/>
+  <circle cx="18" cy="18" r="4.5" fill="#FF5F57"/>
+  <circle cx="33" cy="18" r="4.5" fill="#FEBC2E"/>
+  <circle cx="48" cy="18" r="4.5" fill="#28C840"/>
+  <text x="210" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="10.5" fill="#7D8590">triplexlove@github: ~</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="12.5">
+    <text x="18" y="64" fill="#7EE787">$<tspan x="33" fill="#E6EDF3">whoami</tspan></text>
+    <text x="18" y="86" font-weight="700" fill="#FFFFFF">triplexlove</text>
+    <text x="108" y="86" font-size="11.5" fill="#6E7681"># 网络安全工作者</text>
+    <text x="18" y="112" fill="#7EE787">$<tspan x="33" fill="#E6EDF3">cat focus.txt</tspan></text>
+    <text x="18" y="134" fill="#A5D6FF">Java 反序列化 · JNDI · Windows 底层</text>
+    <text x="18" y="156" fill="#A5D6FF">客户端逆向 · 加密分析 · 授权研究</text>
+    <text x="18" y="184" fill="#7EE787">$<tspan x="33" fill="#E6EDF3">echo $MOTTO</tspan></text>
+    <text x="18" y="206" fill="#E3B341">好奇心是最好的漏洞，也是最好的补丁。</text>
+    <text x="18" y="234" fill="#7EE787">$</text>
+  </g>
+  <rect x="33" y="222" width="7.5" height="13" rx="1.5" fill="#7EE787" opacity="0.75"/>
+</svg>
