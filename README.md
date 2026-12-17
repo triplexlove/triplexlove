@@ -35,7 +35,6 @@
 | [**拾播 LiveGlean**](https://github.com/triplexlove/liveglean) | 把直播变成可搜索的学习笔记：本地录制 → 离线转写 → AI 学习笔记与观众问答（macOS） | `Python` `macOS` |
 | [**2026FastjsonPoC**](https://github.com/triplexlove/2026FastjsonPoC) | Fastjson 1.2.66–1.2.83 JsonType pure-library RCE PoC（AutoType off，JDK8 + Spring Boot） | `Java` |
 | [**javasocket**](https://github.com/triplexlove/javasocket) | Java 实现反序列化建立 socket 连接 | `Java` |
-| [**changePeb**](https://github.com/triplexlove/changePeb) | 使用 PEB 修改当前进程信息 | `C++` |
 
 > ⚠️ 安全类仓库仅供授权测试与学习研究，请勿用于未授权场景。
 
